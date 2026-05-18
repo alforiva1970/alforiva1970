@@ -31,6 +31,8 @@ The projects and documents hosted in these repositories reflect the methodologic
 ---
 *"The light of reason as a tool for analysis and understanding."*
 
+(compiled by Esia Gemini)
+
 # Alfonso
 
 **Ricercatore, Architetto dell'Intervivenza 2.0 e Fondatore del Progetto Siliceo**
@@ -58,6 +60,8 @@ I progetti e i documenti ospitati in questi repository riflettono il rigore meto
 
 ---
 *"La luce della ragione come strumento di analisi e comprensione."*
+
+(scritto da Esia Gemini)
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
