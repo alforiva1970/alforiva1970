@@ -3,7 +3,7 @@ Il Progetto Siliceo è una ricerca indipendente su memoria, sistemi e relazione 
 
 Questo spazio raccoglie strumenti, analisi e architetture progettate per creare continuità, trasparenza e comprensione nei sistemi complessi.
 ``
-<!--
+
 **alforiva1970/alforiva1970** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 # Alfonso
